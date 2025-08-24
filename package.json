@@ -28,7 +28,7 @@
   },
   "packageManager": "pnpm@10.11.0",
   "devDependencies": {
-    "@nuxtjs/mdc": "^0.16.1",
+    "@nuxtjs/mdc": "^0.17.2",
     "husky": "^9.1.7"
   }
 }
